@@ -1,0 +1,9 @@
+{
+    "raw_order_rows": 340249,
+    "duplicate_rows_removed": 1133,
+    "utc_timestamp_rows": 102044,
+    "test_orders_removed": 900,
+    "delivered_orders": 316981,
+    "refund_rows": 10005,
+    "invalid_timestamps_after_cleaning": 0
+}

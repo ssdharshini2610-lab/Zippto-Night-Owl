@@ -1,0 +1,12 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+scipy
+statsmodels
+sqlalchemy
+psycopg[binary]
+openpyxl
